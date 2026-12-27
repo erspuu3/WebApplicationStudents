@@ -1,0 +1,18 @@
+@model List<Student>
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<h2>Students list:</h2>
+
+<a asp-action="CreatingStudent">Create new student</a>
+
+
+<ul>
+    @foreach (var student in Model)
+    {
+        <a asp-action="Details" asp-route-id="@student.Id"> <li>@student.FirstName @student.LastName  @student.CourseTitle @student.GroupTitle</li> </a>
+    }
+</ul>

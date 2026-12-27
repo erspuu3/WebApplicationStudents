@@ -1,0 +1,28 @@
+@model WebApplicationStudents.ViewModels.CreateStudentViewModel
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<h2>title</h2>
+<form method="post" asp-action="CreatingStudent">
+    <label>First Name:</label>
+    <input asp-for="FirstName" type="text">
+    <span asp-validation-for="FirstName"></span><br/>
+    
+    <label>Last Name:</label>
+    <input asp-for="LastName" type="text">
+    <span asp-validation-for="LastName"></span><br/>
+    
+    <label>Course title</label>
+    <input asp-for="CourseTitle" type="text">
+    <span asp-validation-for="CourseTitle"></span><br/>
+    
+    <label>Group title</label>
+    <input asp-for="GroupTitle" type="text">
+    <span asp-validation-for="GroupTitle"></span><br/>
+    
+    <button type="submit">Submit</button>
+    <a asp-action="StudentList">Go back</a>
+</form>

@@ -1,0 +1,46 @@
+@model WebApplicationStudents.ViewModels.GradeStudentViewModel
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<h1> @Model.Student.FirstName @Model.Student.LastName</h1>
+
+
+<form method="post" asp-action="GradeStudent">
+    <input type="hidden" asp-for="@Model.StudentId">
+    <input type="hidden" asp-for="@Model.Student">
+
+    <label>Algeom:</label>
+    <input type="number" asp-for="Algeom">
+    <span asp-validation-for="Algeom"></span><br/>
+
+    <label>Calculus:</label>
+    <input type="number" asp-for="Calculus">
+    <span asp-validation-for="Calculus"></span><br/>
+
+    <label>Ukrainian lang:</label>
+    <input type="number" asp-for="UkrainianLang">
+    <span asp-validation-for="UkrainianLang"></span><br/>
+
+    <label>Physics</label>
+    <input type="number" asp-for="Physics">
+    <span asp-validation-for="Physics"></span><br/>
+
+    <label>Fhl</label>
+    <input type="number" asp-for="Fhl">
+    <span asp-validation-for="Fhl"></span><br/>
+
+    <label>Programming</label>
+    <input type="number" asp-for="Programming">
+    <span asp-validation-for="Programming"></span><br/>
+
+    <label>Discret Math</label>
+    <input type="number" asp-for="DiscretMath">
+    <span asp-validation-for="DiscretMath"></span><br/>
+
+    <button type="submit">Submit</button>
+    <a class="link-student" asp-action="StudentList">Go back</a>
+
+</form>

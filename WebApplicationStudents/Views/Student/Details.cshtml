@@ -1,0 +1,16 @@
+@model Student
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<strong>Name: </strong> @Model.FirstName<br/>
+<strong>Last name: </strong> @Model.LastName<br/>
+<strong>Course title: </strong> @Model.CourseTitle<br/>
+<strong>Group title: </strong> @Model.GroupTitle<br/>
+<strong>Created at: </strong>@Model.CreatedAt<br/>
+<button>Delete student</button>
+<a asp-action="GradeStudent" asp-route-id="@Model.Id">Grade student</a>
+<button>Edit student profile</button>
+<a asp-action="StudentList">Go back</a>
